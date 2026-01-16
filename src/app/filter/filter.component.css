@@ -1,0 +1,18 @@
+.filter-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.tag{
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 3px 5px 3px 3px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+.tag:hover{
+    background-color:rgb(246, 197, 197);
+}

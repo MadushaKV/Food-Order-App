@@ -1,0 +1,21 @@
+<div class="filter-container">
+
+    <Div class="tag">
+        <input type="radio" value="all" name="filter" [(ngModel)]="SelectedRadioButtonValue" (change)="radioButtonSelectedChange()">
+        <span>{{'All Foods('+all+')'}}</span>
+    </Div>
+
+
+    <Div class="tag">
+        <input type="radio" value="fastFood" name="filter" [(ngModel)]="SelectedRadioButtonValue" (change)="radioButtonSelectedChange()">
+        <span>{{'Fast Foods('+fastFood+')'}}</span>
+    </Div>
+    
+
+    <Div class="tag">
+        <input type="radio" value="healthyFood" name="filter" [(ngModel)]="SelectedRadioButtonValue" (change)="radioButtonSelectedChange()">
+        <span>{{'Healthy Foods('+healthyFood+')'}}</span>
+    </Div>
+    
+
+</div>

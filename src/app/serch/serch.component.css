@@ -1,0 +1,35 @@
+.search-button{
+    height: 3rem;
+    width: 5rem;
+    font-size: 1rem;
+    border-radius: 0 10rem 10rem 0;
+    color: rgb(255, 255, 255);
+    background-color: rgb(207, 81, 81);
+    outline: none;
+    border: none;
+}
+
+.search-button:hover{
+    cursor: pointer;
+    border: 2px solid black;
+}
+
+.serch{
+    display: flex;
+    justify-content: center;
+    margin-top: 3rem;
+    margin-bottom: 1.5rem;
+}
+
+.search-bar{
+    
+    padding: 1.2rem;
+    height: 3rem;
+    width: 20rem;
+    border: none;
+    border-radius: 10rem 0 0 10rem;
+    background-color:#f1f1f1;
+    font-size: 1rem;
+    font-weight: 500;
+    outline: none;
+}

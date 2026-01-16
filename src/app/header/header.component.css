@@ -1,0 +1,36 @@
+header{
+    background-color: white;
+    padding: 0px;
+    border-bottom: 1px solid red;
+}
+
+a{
+    color: rgb(255, 90, 90);
+}
+
+a:hover{
+    background-color: aquamarine;
+}
+
+.container{
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo{
+    font-weight: bold;
+    padding: 1em;
+}
+
+nav ul{
+    list-style-type: none;
+    margin: 0px;
+}
+
+nav ul li a{
+    font-weight: bold;
+    padding: 1em;
+    display: inline-block;
+}
+

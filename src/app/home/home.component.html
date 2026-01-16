@@ -1,0 +1,51 @@
+<app-serch (searchtextChange)="onSearchTExtEntered($event)"></app-serch>
+
+<app-filter [all]="getAllFoods()" [fastFood]="getFastFoods()" [healthyFood]="getHealthyFoods()"
+(filterRadioButtonSelectedChange)="onFilterRadioButtonChange($event)">
+</app-filter>
+
+<app-not-found [visible]="!foods || foods.length <=0"
+notFoundMessage="Item not found.."
+resetLingText="Reset Change">
+</app-not-found>
+
+
+<div *ngIf="foods && foods.length > 0" class="cont">
+    <ng-container *ngFor="let food of foods">
+
+        <ng-container  *ngIf="searchText === '' || food.name.toLowerCase().includes(searchText)">
+        
+        <ng-container *ngIf="courseCountRadioButton === 'all' || courseCountRadioButton === food.tags">
+
+            <a class="li" routerLink="food/{{food.id}}">
+
+                <img src="{{food.imageURL}}" alt="">
+                <div class="content">
+                    <div class="name"> {{food.name}} </div>
+                    <span class="favourite {{food.favourite?'' : 'not'}}"> ❤ </span>
+                    <!--StarRating-->
+                    <div class="star-rating">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                    <div class="product-item-footer">
+                        <div class="origin">
+                            <span *ngFor="let org of food.origins">
+                                {{org}}
+                            </span>
+                        </div>
+                        <div class="cock-time">
+                                🕔{{food.coockTime}}   
+                        </div>
+                    </div>
+                    <div class="price">
+                        {{food.price|currency}}
+                    </div>
+                </div>
+            </a>
+        </ng-container>
+        </ng-container>
+    </ng-container>
+</div>
+
+
+
